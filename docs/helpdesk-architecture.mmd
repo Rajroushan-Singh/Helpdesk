@@ -1,55 +1,66 @@
+%%{init: {
+  "theme": "base",
+  "flowchart": { "curve": "basis", "nodeSpacing": 28, "rankSpacing": 52 },
+  "themeVariables": {
+    "background": "#0b1020",
+    "primaryColor": "#141d38",
+    "primaryTextColor": "#e6edf7",
+    "primaryBorderColor": "#6366f1",
+    "lineColor": "#64748b",
+    "fontFamily": "Inter, system-ui, -apple-system, sans-serif",
+    "fontSize": "13px"
+  }
+}}%%
 flowchart LR
-  %% Improved AI-Powered IT Support Workflow Architecture
-
-  subgraph PEOPLE["People & Roles"]
+  subgraph PEOPLE["👤 People & Roles"]
     direction TB
-    EMP["Employee"]
-    ADM["Administrator"]
-    HSA["Human Support Agent"]
+    EMP(["👨‍💼 Employee"])
+    ADM(["🛡️ Administrator"])
+    HSA(["🎧 Human Support Agent"])
   end
 
-  subgraph FRONT["Frontend Workspace"]
-    UI["React 19 + Vite + Tailwind<br/>Employee · Admin · Agent views"]
+  subgraph FRONT["🖥️ Frontend Workspace"]
+    UI["<b>React 19 + Vite + Tailwind</b><br/>Employee · Admin · Agent views"]
   end
 
-  subgraph BACKEND["Backend & Orchestration"]
+  subgraph BACKEND["⚙️ Backend & Orchestration"]
     direction TB
-    REST["FastAPI REST API<br/>JWT · SQLAlchemy"]
+    REST["⚡ <b>FastAPI REST API</b><br/>JWT · SQLAlchemy"]
 
-    subgraph GRAPH["LangGraph Support Workflow"]
+    subgraph GRAPH["🔄 LangGraph Support Workflow"]
       direction TB
-      INTAKE["Intake Agent<br/>classification · extraction · priority"]
-      CLARIFY["Clarification Agent<br/>ask for missing details"]
-      KNOWLEDGE["Knowledge Agent<br/>policy-grounded RAG answer"]
-      ACTION["Action Agent<br/>supported mock actions"]
-      APPROVAL["Admin Approval Gate<br/>approve / reject"]
-      ESCALATION["Escalation Agent<br/>human handoff decision"]
+      INTAKE["🧭 Intake Agent<br/><i>classification · extraction · priority</i>"]
+      CLARIFY["💬 Clarification Agent<br/><i>ask for missing details</i>"]
+      KNOWLEDGE["📚 Knowledge Agent<br/><i>policy-grounded RAG answer</i>"]
+      ACTION["🛠️ Action Agent<br/><i>supported mock actions</i>"]
+      APPROVAL{"✋ Admin Approval Gate<br/><i>approve / reject</i>"}
+      ESCALATION["🚨 Escalation Agent<br/><i>human handoff decision</i>"]
     end
 
-    QUEUE["Admin Escalation Queue"]
-    AGENT["Assigned Support Agent<br/>progress · resolution notes"]
+    QUEUE["📥 Admin Escalation Queue"]
+    AGENT["🧑‍🔧 Assigned Support Agent<br/><i>progress · resolution notes</i>"]
   end
 
-  subgraph AI["AI & Retrieval Components"]
+  subgraph AI["🧠 AI & Retrieval Components"]
     direction TB
-    CLASSIFIER["scikit-learn classifier"]
-    EXTRACTOR["Groq structured extraction"]
-    POLICIES["15 Markdown IT Policies"]
-    SEARCH["Sentence Transformers + FAISS<br/>BM25 · rank fusion · reranker"]
-    GENERATOR["Groq grounded answer generator"]
+    CLASSIFIER["📈 scikit-learn classifier"]
+    EXTRACTOR["✨ Groq structured extraction"]
+    POLICIES["📄 15 Markdown IT Policies"]
+    SEARCH["🔎 Sentence Transformers + FAISS<br/><i>BM25 · rank fusion · reranker</i>"]
+    GENERATOR["🤖 Groq grounded answer generator"]
   end
 
-  subgraph DATA["Persistence"]
+  subgraph DATA["💾 Persistence"]
     direction TB
-    SQL[("SQLite<br/>users · tickets")]
-    CHECKPOINT[("SQLite Checkpoint Store<br/>paused graph state")]
+    SQL[("🗄️ SQLite<br/>users · tickets")]
+    CHECKPOINT[("⏸️ SQLite Checkpoint Store<br/>paused graph state")]
   end
 
   %% Client -> API
   EMP --> UI
   ADM --> UI
   HSA --> UI
-  UI -->|"HTTPS / JSON"| REST
+  UI ==>|"HTTPS / JSON"| REST
 
   %% Core Workflow
   REST --> INTAKE
@@ -81,13 +92,13 @@ flowchart LR
   GRAPH -.-> CHECKPOINT
 
   %% Styling
-  classDef human fill:#f3e8ff,stroke:#9333ea,color:#2e1065,stroke-width:2px
-  classDef frontend fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e,stroke-width:2px
-  classDef api fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b,stroke-width:2px
-  classDef agent fill:#e0e7ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px
-  classDef gate fill:#fce7f3,stroke:#db2777,color:#500724,stroke-width:2px
-  classDef ai fill:#ecfdf5,stroke:#059669,color:#064e3b,stroke-width:1.5px
-  classDef store fill:#fef3c7,stroke:#d97706,color:#451a03,stroke-width:1.5px
+  classDef human fill:#241738,stroke:#c084fc,color:#f5ebff,stroke-width:2px
+  classDef frontend fill:#0f2942,stroke:#38bdf8,color:#e0f2fe,stroke-width:2px
+  classDef api fill:#162042,stroke:#818cf8,color:#eef2ff,stroke-width:2px
+  classDef agent fill:#182447,stroke:#6366f1,color:#e0e7ff,stroke-width:1.5px
+  classDef gate fill:#381633,stroke:#f472b6,color:#fdf2f8,stroke-width:2px
+  classDef ai fill:#0e2f29,stroke:#34d399,color:#ecfdf5,stroke-width:1.5px
+  classDef store fill:#33240d,stroke:#fbbf24,color:#fef3c7,stroke-width:1.5px
 
   class EMP,ADM,HSA human
   class UI frontend
@@ -96,4 +107,12 @@ flowchart LR
   class APPROVAL gate
   class CLASSIFIER,EXTRACTOR,POLICIES,SEARCH,GENERATOR ai
   class SQL,CHECKPOINT store
-```[cite: 1, 2, 3]
+
+  %% Subgraph borders
+  style PEOPLE fill:#140f24,stroke:#7e22ce,stroke-width:1.5px,color:#e9d5ff
+  style FRONT fill:#0b1c2e,stroke:#0284c7,stroke-width:1.5px,color:#bae6fd
+  style BACKEND fill:#0e152b,stroke:#4f46e5,stroke-width:1.5px,color:#c7d2fe
+  style GRAPH fill:#121b36,stroke:#6366f1,stroke-width:1.5px,stroke-dasharray: 5 5,color:#a5b4fc
+  style AI fill:#0a211d,stroke:#059669,stroke-width:1.5px,color:#a7f3d0
+  style DATA fill:#241909,stroke:#d97706,stroke-width:1.5px,color:#fde68a
+```[cite: 1, 2, 3, 4, 5]
