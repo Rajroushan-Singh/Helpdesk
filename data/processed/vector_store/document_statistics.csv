@@ -1,0 +1,16 @@
+document_name,category,chunk_count,total_tokens
+POL001_Acceptable_Use_Policy_for_AEC_Firms,Acceptable Use,25,2838
+POL002_AI_Acceptable_Use_Policy_for_AEC_Firms,Acceptable Use,52,6208
+POL003_BYOD_Policy_for_AEC_Firms,Device Management,23,2568
+POL004_Incident_Response_Plan_for_AEC_Firms,Incident Response,30,3244
+POL005_Remote_Work_Security_Policy_for_AEC_Firms,Remote Work,23,2540
+POL006_Acceptable_Use_Policy,Acceptable Use,22,2391
+POL007_AI_Acceptable_Use_Policy,Acceptable Use,48,5337
+POL008_BYOD_Policy,Device Management,22,2293
+POL009_Incident_Response_Plan,Incident Response,29,3166
+POL010_Remote_Work_Security_Policy,Remote Work,19,2075
+POL011_IT_Offboarding_Checklist,IT Offboarding,26,2639
+POL012_IT_Onboarding_Checklist,IT Onboarding,23,2389
+POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,Identity and Access,41,6019
+POL014_Password_Policy_Best_Practice_Tracker,Identity and Access,21,2803
+POL015_Open_IT_Policy_Library,General IT,17,2299

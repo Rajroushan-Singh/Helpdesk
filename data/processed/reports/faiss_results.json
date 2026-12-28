@@ -1,0 +1,272 @@
+[
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 1,
+        "chunk_id": "POL006_ACCEPTABLE_USE_POLICY_CH0015",
+        "document_name": "POL006_Acceptable_Use_Policy",
+        "section": "Acceptable Use Policy > 8. Physical Security",
+        "score": 0.7203354239463806,
+        "text": "- Don't leave company laptops unattended in vehicles, public spaces, or unsecured areas.\n- Lock your workstation when you leave your desk — even for a few minutes.\n- Report lost or stolen devices to IT immediately — within 1 hour if possible. The faster IT knows, the faster they can remotely wipe the device and secure company data.\n- Don't let unauthorized individuals tailgate into the office or access server rooms, network closets, or IT storage areas.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 2,
+        "chunk_id": "POL001_ACCEPTABLE_USE_POLICY_FOR_AEC_FIRMS_CH0018",
+        "document_name": "POL001_Acceptable_Use_Policy_for_AEC_Firms",
+        "section": "Acceptable Use Policy for AEC Firms > 8. Physical Security",
+        "score": 0.6943914890289307,
+        "text": "- Don't leave firm laptops unattended in vehicles, public spaces, or unsecured areas on project sites.\n- Lock your workstation when you leave your desk — even for a few minutes.\n- Report lost or stolen devices to IT immediately — within 1 hour if possible. The faster IT knows, the faster they can remotely wipe the device and secure firm data.\n- Don't let unauthorized individuals tailgate into the office or access server rooms, network closets, or IT storage areas.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 3,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0013",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 8. Incident Reporting While Remote",
+        "score": 0.6390466690063477,
+        "text": "The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\nRemote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen on a Friday afternoon, IT needs to know right away — not Monday morning.\n\n!!! tip \"Company administrators\"\n    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 4,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0008",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 5. Physical Security > 5.2 Travel and Public Spaces",
+        "score": 0.6383757591247559,
+        "text": "- Never leave a company laptop unattended in a car, hotel room (unless in a safe), conference room, or airport.\n- Use a privacy screen on your laptop when working in public spaces — especially on planes and in co-working spaces.\n- Don't discuss confidential client or business information on phone calls in public places where you can be overheard. This includes airport gates, coffee shops, and shared co-working areas.\n- When working from a client's office, follow their physical security requirements in addition to the company's.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 5,
+        "chunk_id": "POL005_REMOTE_WORK_SECURITY_POLICY_FOR_AEC_FIRMS_CH0015",
+        "document_name": "POL005_Remote_Work_Security_Policy_for_AEC_Firms",
+        "section": "Remote Work Security Policy for AEC Firms > 8. Incident Reporting While Remote",
+        "score": 0.6226568222045898,
+        "text": "The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\nRemote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen from a site trailer on a Friday afternoon, IT needs to know right away — not Monday morning.\n\n!!! tip \"Firm administrators\"\n    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.\n\n---"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 1,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0003",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 3. Network Security > 3.1 VPN Required",
+        "score": 0.7404313683509827,
+        "text": "Always use the company's VPN when accessing company resources from outside the office. This includes email, cloud storage, client files, and any internal systems.\n\nThe VPN encrypts your connection so that even if the network you're on is compromised, your data stays protected. Don't access company resources without it — even from your home network.\n\n!!! tip \"Company administrators\"\n    Specify your VPN solution and enrollment process here. Include: how to install the VPN client, how to connect, who to contact if it's not working, and any split-tunneling policies."
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 2,
+        "chunk_id": "POL005_REMOTE_WORK_SECURITY_POLICY_FOR_AEC_FIRMS_CH0003",
+        "document_name": "POL005_Remote_Work_Security_Policy_for_AEC_Firms",
+        "section": "Remote Work Security Policy for AEC Firms > 3. Network Security > 3.1 VPN Required",
+        "score": 0.6997048854827881,
+        "text": "Always use the firm's VPN when accessing firm resources from outside the office. This includes email, cloud storage, project files, and any internal systems.\n\nThe VPN encrypts your connection so that even if the network you're on is compromised, your data stays protected. Don't access firm resources without it — even from your home network.\n\n!!! tip \"Firm administrators\"\n    Specify your VPN solution and enrollment process here. Include: how to install the VPN client, how to connect, who to contact if it's not working, and any split-tunneling policies."
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 3,
+        "chunk_id": "POL006_ACCEPTABLE_USE_POLICY_CH0014",
+        "document_name": "POL006_Acceptable_Use_Policy",
+        "section": "Acceptable Use Policy > 7. Network and Internet Use",
+        "score": 0.6807878613471985,
+        "text": "- The company's network is monitored. IT can see what devices are connected and what traffic is flowing through the network.\n- Don't use the company's network for high-bandwidth personal activities (streaming, large personal downloads, torrenting) that degrade performance for everyone.\n- Don't attempt to access the company's network infrastructure (routers, switches, firewalls, servers) unless you're authorized IT staff.\n- When working remotely, use the company VPN to access company resources.\n\n---"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 4,
+        "chunk_id": "POL006_ACCEPTABLE_USE_POLICY_CH0009",
+        "document_name": "POL006_Acceptable_Use_Policy",
+        "section": "Acceptable Use Policy > 5. Unacceptable Use",
+        "score": 0.6092120409011841,
+        "text": "the following are never acceptable, regardless of the circumstances :\n\n1. accessing, downloading, storing, or distributing illegal content on company systems 2. using company resources to harass, threaten, or discriminate against anyone 3. attempting to bypass security controls, firewalls, content filters, or access restrictions 4. connecting unauthorized devices to the company ' s network ( personal routers, network switches, wireless access points ) 5. using company systems for personal commercial activity, side businesses, or freelance work 6. sharing company credentials, vpn access, or software licenses with anyone outside the company ( including family members ) 7. installing unauthorized remote access tools ( teamviewer, anydesk, personal vpn clients ) on company devices 8. disabling, uninstalling, or interfering with endpoint protection software, device management, or security tools 9. connecting to the company network from a device that doesn ' t meet the company"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 5,
+        "chunk_id": "POL008_BYOD_POLICY_CH0002",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 2. Scope",
+        "score": 0.5827518701553345,
+        "text": "This policy applies to anyone who uses a personally owned device to access the company's resources — employees, contractors, consultants, and interns.\n\n\"Company resources\" includes:\n\n- Company email (Microsoft 365, Google Workspace)\n- Cloud storage and collaboration platforms (SharePoint, OneDrive, Dropbox, Google Drive, Slack, Teams)\n- The company's VPN\n- Company-managed applications and project management tools\n- Any system you log into with company credentials\n\nThis policy does **not** cover company-owned devices that employees take home — those are covered by the company's Acceptable Use Policy.\n\n---"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 1,
+        "chunk_id": "POL014_PASSWORD_POLICY_BEST_PRACTICE_TRACKER_CH0010",
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "section": "Password Policy Best Practice Tracker > 3. What This Means for Your Company > Stop doing these things",
+        "score": 0.5806751251220703,
+        "text": "8 - character password with special characters. - * * stop allowing short passwords. * * if you ' re still accepting 8 - character passwords without mfa, every authority says you ' re below\n\nthe minimum acceptable standard."
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 2,
+        "chunk_id": "POL014_PASSWORD_POLICY_BEST_PRACTICE_TRACKER_CH0002",
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "section": "Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance",
+        "score": 0.5749176740646362,
+        "text": "| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |\n|---|---|---|---|\n| **Minimum password length** | 15 characters (no MFA) / 8 characters (with MFA) | 8 characters (system minimum, not customizable); **14 characters recommended** | 14 characters (no MFA) / 8 characters (with MFA) |"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 3,
+        "chunk_id": "POL014_PASSWORD_POLICY_BEST_PRACTICE_TRACKER_CH0007",
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "section": "Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance",
+        "score": 0.5572865009307861,
+        "text": "organization - specific passwords. | | * * maximum password length * * | support at least 64 characters. | 256 characters. | no explicit maximum specified. support long passphrases. |\n\n| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |\n|---|---|---|---|\n| **Passphrases** | Encouraged. Long, memorable phrases are stronger than short complex passwords. | Supported but not specifically promoted. | Explicitly recommended over traditional passwords. |\n| **Password managers** | Supported. Allow paste in password fields. | Not explicitly addressed in policy docs. | Recommended. |\n| **Account lockout** | Not explicitly specified; rate limiting recommended. | 10 failed attempts â†’ 1-minute Smart Lockout. | 5 failed attempts â†’ lockout (duration at company discretion). |"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 4,
+        "chunk_id": "POL014_PASSWORD_POLICY_BEST_PRACTICE_TRACKER_CH0006",
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "section": "Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance",
+        "score": 0.5528795719146729,
+        "text": "portal access as of october 2026. security defaults ( which includes mfa ) enabled by default for new tenants. | strongly recommended. recognized as the \" most secure user authentication method available. \" |\n\n| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |\n|---|---|---|---|\n| **Banned / blocked passwords** | Required. Must block commonly used, expected, and breached passwords. | Built in. Global banned list + customizable list (up to 1,000 terms). Checked at creation, change, and reset. | Required. Block bad, breached, and organization-specific passwords. |\n| **Maximum password length** | Support at least 64 characters. | 256 characters. | No explicit maximum specified. Support long passphrases. |"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 5,
+        "chunk_id": "POL014_PASSWORD_POLICY_BEST_PRACTICE_TRACKER_CH0012",
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "section": "Password Policy Best Practice Tracker > 3. What This Means for Your Company > Start doing these things",
+        "score": 0.5489039421081543,
+        "text": "horse battery staple \" is easier to remember and harder to crack than \" p @ ssw0rd! \". encourage employees to use passphrases — 4 - 5 random words strung together.\n\n- * * support password managers. * * don ' t block paste in password fields. encourage employees to use a password manager so they can maintain unique, long passwords for every service. - * * set your minimum to at least 14 characters * * for any account that doesn ' t have mfa. if mfa is enabled, 8 characters is acceptable per nist and cis, but 14 + is still better."
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 1,
+        "chunk_id": "POL008_BYOD_POLICY_CH0016",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 8. Offboarding",
+        "score": 0.634468138217926,
+        "text": "When you leave the company — or when your BYOD approval is revoked — the following happens:\n\n1. IT revokes access to company email, VPN, cloud storage, and all company-managed applications.\n2. If the device has an MDM profile, IT removes it (which may wipe the work container).\n3. You must delete any company data remaining on the device — client files, downloaded emails, cached documents.\n4. Any company-licensed software on the device must be uninstalled.\n\nThis applies regardless of whether you're leaving voluntarily or involuntarily. If you're terminated, access revocation may happen immediately — before you're notified.\n\n---"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 2,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0003",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 2. Immediate Actions (Day of Departure)",
+        "score": 0.5614500045776367,
+        "text": "These steps should happen on the employee's last day — or, for involuntary terminations, at the time of the termination meeting. Don't wait until the next business day."
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 3,
+        "chunk_id": "POL003_BYOD_POLICY_FOR_AEC_FIRMS_CH0017",
+        "document_name": "POL003_BYOD_Policy_for_AEC_Firms",
+        "section": "BYOD Policy for AEC Firms > 8. Offboarding",
+        "score": 0.5543414354324341,
+        "text": "When you leave the firm — or when your BYOD approval is revoked — the following happens:\n\n1. IT revokes access to firm email, VPN, cloud storage, and all firm-managed applications.\n2. If the device has an MDM profile, IT removes it (which may wipe the work container).\n3. You must delete any firm data remaining on the device — project files, downloaded emails, cached documents, screenshots of project data.\n4. Any firm-licensed software on the device must be uninstalled.\n\nThis applies regardless of whether you're leaving voluntarily or involuntarily. If you're terminated, access revocation may happen immediately — before you're notified.\n\n---"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 4,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0001",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 1. What This Is",
+        "score": 0.5122393369674683,
+        "text": "This is a checklist for IT teams and managers to follow when someone leaves the company — whether they resign, are terminated, or a contractor's engagement ends. It covers everything from disabling accounts to recovering hardware and transferring data.\n\nOffboarding is where most small and mid-sized companies drop the ball. A departing employee's accounts stay active for days or weeks. Their laptop sits in a drawer with client data on it. Shared passwords they knew never get rotated. Every one of these is a security risk — and some of them are compliance risks too.\n\nThis checklist makes sure nothing gets missed. The goal is simple: when someone leaves, their access ends immediately, their data is preserved for the company, and their equipment is recovered and wiped."
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 5,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0013",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 4. Data Preservation and Transfer > 4.1 Email",
+        "score": 0.48758506774902344,
+        "text": "- [ ] Export or archive the departing employee's mailbox according to your retention policy\n- [ ] Set up email forwarding or auto-reply for an appropriate period (typically 30–90 days)\n- [ ] Transfer ownership of any shared mailboxes the employee managed"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 1,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0013",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 5. Response Phases > Phase 1 Detection and Reporting",
+        "score": 0.6609744429588318,
+        "text": "**Who reports:** Anyone at the company. Every employee should know how to report a suspected incident.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\n**What to include in a report:**\n\n- What happened (what you saw, what you did, what seems wrong)\n- When it happened (as precisely as possible)\n- What systems or data are affected\n- Whether you clicked anything, entered credentials, or opened attachments\n- Screenshots if possible\n\n**Rule:** Report first, investigate later. Employees should never try to investigate or fix a security incident on their own. Fast reporting is not punished — delayed reporting creates real risk."
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 2,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0013",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 5. Response Phases > Phase 1 Detection and Reporting",
+        "score": 0.6534036993980408,
+        "text": "**Who reports:** Anyone at the firm. Every employee should know how to report a suspected incident.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\n**What to include in a report:**\n\n- What happened (what you saw, what you did, what seems wrong)\n- When it happened (as precisely as possible)\n- What systems or data are affected\n- Whether you clicked anything, entered credentials, or opened attachments\n- Screenshots if possible\n\n**Rule:** Report first, investigate later. Employees should never try to investigate or fix a security incident on their own. Fast reporting is not punished — delayed reporting creates real risk."
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 3,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0008",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 4. Incident Classification",
+        "score": 0.6272314786911011,
+        "text": "Not every security event is a full-blown incident. This classification helps you decide how to respond."
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 4,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0008",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 4. Incident Classification",
+        "score": 0.6272314786911011,
+        "text": "Not every security event is a full-blown incident. This classification helps you decide how to respond."
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 5,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0020",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 6. Client Notification",
+        "score": 0.6028921604156494,
+        "text": ", and what they should do. don ' t speculate about things you don ' t yet know. 5. * * document everything. * * every client communication about the incident should be documented.\n\n---"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 1,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0012",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 3. Understanding Phishing Resistance",
+        "score": 0.7971892356872559,
+        "text": "Not all MFA stops phishing. Here's why it matters.\n\nA **phishable** MFA method is one where an attacker can trick you into handing over your second factor. The classic attack: you get a fake login page that looks exactly like Microsoft 365. You enter your password and your SMS code. The attacker relays both to the real site in real time and takes over your session. This is called an adversary-in-the-middle (AitM) attack, and it works against SMS, email OTP, TOTP authenticator apps, and even basic push notifications."
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 2,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0001",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 1. What This Is",
+        "score": 0.7748867273330688,
+        "text": "This is a reference page that compares common multi-factor authentication (MFA) methods side by side — rated on phishing resistance, user friction, cost, and how practical they are for small and mid-sized businesses.\n\nMFA is the single most effective thing a company can do to prevent account compromise. All three major authorities (NIST, Microsoft, and CIS) agree on that. But not all MFA methods offer the same level of protection. SMS codes and authenticator apps are far better than passwords alone, but they can still be phished. Hardware keys and passkeys are in a different league — they're resistant to phishing by design.\n\nThis page helps you decide which MFA methods to deploy, where to prioritize, and what to push toward over time.\n\n---"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 3,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0038",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > CISA",
+        "score": 0.7558444142341614,
+        "text": "- [CISA: Implementing Phishing-Resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) — Federal guidance applicable to any organization\n- [CISA: More Than a Password](https://www.cisa.gov/MFA) — General MFA guidance"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 4,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0037",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > Microsoft",
+        "score": 0.7181555032730103,
+        "text": "- [Microsoft Entra ID: Authentication Methods](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods) — Detailed guide to all supported MFA methods\n- [Microsoft: Phishing-Resistant MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths) — Authentication strengths and conditional access policies"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 5,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0002",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 2. The Comparison Matrix",
+        "score": 0.6829179525375366,
+        "text": "| Method | Phishing Resistance | User Friction | Per-User Cost | SMB Suitability | Best For |\n|--------|-------------------|---------------|--------------|----------------|----------|\n| **SMS / Text Message** | Low | Low | Free | Good (easy to deploy, but weakest MFA option) | Legacy systems that don't support better options |"
+    }
+]

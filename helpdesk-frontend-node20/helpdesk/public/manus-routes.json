@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Sign in" },
+    { "path": "/login", "title": "Sign in" },
+    { "path": "/employee", "title": "Employee dashboard" },
+    { "path": "/employee/tickets/:ticketId", "title": "Employee ticket details" },
+    { "path": "/admin", "title": "Administrator dashboard" },
+    { "path": "/admin/tickets/:ticketId", "title": "Administrator ticket details" },
+    { "path": "/admin/escalations", "title": "Escalation management" },
+    { "path": "/support-agent", "title": "Support agent dashboard" }
+  ]
+}

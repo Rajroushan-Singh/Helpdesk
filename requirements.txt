@@ -1,0 +1,38 @@
+
+# Core data processing
+numpy
+pandas
+tqdm
+
+# RAG and retrieval
+sentence-transformers
+faiss-cpu
+rank-bm25>=0.2.2
+
+# LLM providers and DSPy
+groq
+openai
+dspy-ai
+litellm
+
+# Environment
+python-dotenv
+
+# Agent orchestration
+langgraph
+langgraph-checkpoint-sqlite
+
+# Backend
+fastapi
+uvicorn[standard]
+sqlalchemy
+PyJWT
+pwdlib[argon2]
+
+# Evaluation and tracing
+ragas
+langsmith
+
+# Testing
+pytest
+httpx

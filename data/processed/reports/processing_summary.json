@@ -1,0 +1,39 @@
+{
+  "project_name": "HelpDesk",
+  "source_filename": "all_open_it_policies (2).md",
+  "source_bytes": 374352,
+  "source_characters": 371526,
+  "source_lines": 6178,
+  "decoding_method": "utf-8-sig",
+  "source_markers_found": 16,
+  "segments_extracted": 16,
+  "aggregate_documents_excluded": 1,
+  "empty_or_short_documents_excluded": 0,
+  "documents_before_exact_deduplication": 15,
+  "documents_after_exact_deduplication": 15,
+  "exact_duplicates_removed": 0,
+  "documents_with_placeholders": 13,
+  "total_placeholders": 75,
+  "documents_with_encoding_warnings": 0,
+  "remaining_encoding_warnings": {},
+  "encoding_replacements": {
+    "â€”": 465,
+    "â€“": 20,
+    "Â·": 4
+  },
+  "documents_with_markdown_tables": 15,
+  "documents_with_checklists": 2,
+  "category_counts": {
+    "Acceptable Use": 2,
+    "AI Usage": 2,
+    "Device Management": 2,
+    "Incident Response": 2,
+    "Remote Work": 2,
+    "IT Offboarding": 1,
+    "IT Onboarding": 1,
+    "Identity and Access": 2,
+    "General IT": 1
+  },
+  "processed_documents_directory": "/content/HelpDesk/data/processed/policies",
+  "reports_directory": "/content/HelpDesk/data/processed/reports"
+}

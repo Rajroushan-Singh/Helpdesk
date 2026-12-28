@@ -1,0 +1,182 @@
+[
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 1,
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "score": 0.04299131228706296
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 2,
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "score": 0.037769908484172526
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 3,
+        "document_name": "POL005_Remote_Work_Security_Policy_for_AEC_Firms",
+        "score": 0.03229916713423915
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 4,
+        "document_name": "POL009_Incident_Response_Plan",
+        "score": 0.01957395564906998
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 5,
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "score": 0.019314081291815867
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 1,
+        "document_name": "POL008_BYOD_Policy",
+        "score": 0.1381154106079026
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 2,
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "score": 0.1156545103188894
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 3,
+        "document_name": "POL006_Acceptable_Use_Policy",
+        "score": 0.09678210459157259
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 4,
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "score": 0.055717473109075266
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 5,
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "score": 0.03936360954484585
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 1,
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "score": 0.04895510337001182
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 2,
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "score": 0.04497916113226953
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 3,
+        "document_name": "POL015_Open_IT_Policy_Library",
+        "score": 0.04275205350643663
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 4,
+        "document_name": "POL008_BYOD_Policy",
+        "score": 0.04151582647715511
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 5,
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "score": 0.03958201048229469
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 1,
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "score": 0.060628326100097274
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 2,
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "score": 0.035350866937139055
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 3,
+        "document_name": "POL008_BYOD_Policy",
+        "score": 0.031218285377495568
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 4,
+        "document_name": "POL009_Incident_Response_Plan",
+        "score": 0.028348681915218783
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 5,
+        "document_name": "POL007_AI_Acceptable_Use_Policy",
+        "score": 0.026542723435395904
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 1,
+        "document_name": "POL009_Incident_Response_Plan",
+        "score": 0.06114682068386425
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 2,
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "score": 0.06033500262275064
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 3,
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "score": 0.03463012765300556
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 4,
+        "document_name": "POL015_Open_IT_Policy_Library",
+        "score": 0.027413110778532
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 5,
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "score": 0.025128654993005567
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 1,
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "score": 0.1094097477809652
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 2,
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "score": 0.06594902963807696
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 3,
+        "document_name": "POL014_Password_Policy_Best_Practice_Tracker",
+        "score": 0.04509255016191453
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 4,
+        "document_name": "POL009_Incident_Response_Plan",
+        "score": 0.009654125195715454
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 5,
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "score": 0.009525951840004059
+    }
+]

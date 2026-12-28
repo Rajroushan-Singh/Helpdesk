@@ -1,0 +1,272 @@
+[
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 1,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0014",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 4. Data Preservation and Transfer > 4.2 Files and Documents",
+        "score": 0.17473515266172424,
+        "text": "- [ ] Transfer ownership of files in cloud storage (OneDrive, Google Drive, Dropbox) to the employee's manager or a designated team member\n- [ ] Check for locally stored files on the employee's laptop before wiping — copy anything that should be preserved to company storage\n- [ ] Review and transfer ownership of any shared folders or document libraries the employee created"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 2,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0013",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 8. Incident Reporting While Remote",
+        "score": 0.12369536241672735,
+        "text": "The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\nRemote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen on a Friday afternoon, IT needs to know right away — not Monday morning.\n\n!!! tip \"Company administrators\"\n    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 3,
+        "chunk_id": "POL005_REMOTE_WORK_SECURITY_POLICY_FOR_AEC_FIRMS_CH0015",
+        "document_name": "POL005_Remote_Work_Security_Policy_for_AEC_Firms",
+        "section": "Remote Work Security Policy for AEC Firms > 8. Incident Reporting While Remote",
+        "score": 0.12065788686463885,
+        "text": "The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\nRemote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen from a site trailer on a Friday afternoon, IT needs to know right away — not Monday morning.\n\n!!! tip \"Firm administrators\"\n    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.\n\n---"
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 4,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0010",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 4. Incident Classification > Severity 2 High",
+        "score": 0.07082350698588394,
+        "text": "Confirmed security event with potential for significant impact, but not actively causing damage right now.\n\nExamples: compromised user account (not admin), malware detected and contained on one device, lost/stolen laptop with client data, phishing attack where credentials were entered but no unauthorized access detected yet\n\n**Response time:** Within 2 hours. Incident Lead and Technical Lead assess and contain. Determine if escalation to Severity 1 is needed."
+    },
+    {
+        "query": "What should an employee do if their laptop is stolen?",
+        "rank": 5,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0010",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 4. Incident Classification > Severity 2 High",
+        "score": 0.07081403650810345,
+        "text": "Confirmed security event with potential for significant impact, but not actively causing damage right now.\n\nExamples: compromised user account (not admin), malware detected and contained on one device, lost/stolen laptop with project data, phishing attack where credentials were entered but no unauthorized access detected yet\n\n**Response time:** Within 2 hours. Incident Lead and Technical Lead assess and contain. Determine if escalation to Severity 1 is needed."
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 1,
+        "chunk_id": "POL008_BYOD_POLICY_CH0009",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 5. What You Can and Can't Do on Personal Devices > 5.1 Allowed",
+        "score": 0.23268182230472326,
+        "text": "- Access company email and calendar\n- Join video calls and use company messaging tools (Teams, Slack, Zoom)\n- View and comment on documents through approved cloud platforms\n- Use company-approved mobile apps for time tracking, expense reporting, and project management\n- Access the company VPN for remote work (if your device meets the requirements above)"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 2,
+        "chunk_id": "POL008_BYOD_POLICY_CH0013",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 6. Security Responsibilities",
+        "score": 0.21905146974254752,
+        "text": "company data into personal apps. 5. * * connect securely. * * use the company vpn when accessing company resources over the internet. don ' t access company email or files over public wi\n\n- fi without the vpn. 6. * * let it help with issues. * * if your device has a security problem ( malware, suspicious behavior ), tell it. they can help without accessing your personal data in most cases.\n\n---"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 3,
+        "chunk_id": "POL008_BYOD_POLICY_CH0002",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 2. Scope",
+        "score": 0.2174665177483054,
+        "text": "This policy applies to anyone who uses a personally owned device to access the company's resources — employees, contractors, consultants, and interns.\n\n\"Company resources\" includes:\n\n- Company email (Microsoft 365, Google Workspace)\n- Cloud storage and collaboration platforms (SharePoint, OneDrive, Dropbox, Google Drive, Slack, Teams)\n- The company's VPN\n- Company-managed applications and project management tools\n- Any system you log into with company credentials\n\nThis policy does **not** cover company-owned devices that employees take home — those are covered by the company's Acceptable Use Policy.\n\n---"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 4,
+        "chunk_id": "POL006_ACCEPTABLE_USE_POLICY_CH0014",
+        "document_name": "POL006_Acceptable_Use_Policy",
+        "section": "Acceptable Use Policy > 7. Network and Internet Use",
+        "score": 0.21200266294779463,
+        "text": "- The company's network is monitored. IT can see what devices are connected and what traffic is flowing through the network.\n- Don't use the company's network for high-bandwidth personal activities (streaming, large personal downloads, torrenting) that degrade performance for everyone.\n- Don't attempt to access the company's network infrastructure (routers, switches, firewalls, servers) unless you're authorized IT staff.\n- When working remotely, use the company VPN to access company resources.\n\n---"
+    },
+    {
+        "query": "How can employees access the company VPN?",
+        "rank": 5,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0003",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 3. Network Security > 3.1 VPN Required",
+        "score": 0.21163678507781047,
+        "text": "Always use the company's VPN when accessing company resources from outside the office. This includes email, cloud storage, client files, and any internal systems.\n\nThe VPN encrypts your connection so that even if the network you're on is compromised, your data stays protected. Don't access company resources without it — even from your home network.\n\n!!! tip \"Company administrators\"\n    Specify your VPN solution and enrollment process here. Include: how to install the VPN client, how to connect, who to contact if it's not working, and any split-tunneling policies."
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 1,
+        "chunk_id": "POL012_IT_ONBOARDING_CHECKLIST_CH0012",
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "section": "IT Onboarding Checklist > 4. Security Configuration > 4.2 Password Manager Setup",
+        "score": 0.15283552105626744,
+        "text": "- [ ] Create the new hire's account in the company password manager\n- [ ] Share any team or department password vaults they need access to\n- [ ] Walk them through creating a strong master password (see [Password Policy Best Practices](Password-Policy-Best-Practices.md))\n- [ ] Show them how to generate and store unique passwords for each service"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 2,
+        "chunk_id": "POL010_REMOTE_WORK_SECURITY_POLICY_CH0015",
+        "document_name": "POL010_Remote_Work_Security_Policy",
+        "section": "Remote Work Security Policy > 10. Disclaimer",
+        "score": 0.1244140937466983,
+        "text": "This policy covers the company's requirements for working outside the office. It doesn't replace the company's Acceptable Use Policy, BYOD Policy, or client-specific security requirements. If a client contract imposes stricter remote work requirements, the stricter requirement applies.\n\n---"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 3,
+        "chunk_id": "POL005_REMOTE_WORK_SECURITY_POLICY_FOR_AEC_FIRMS_CH0019",
+        "document_name": "POL005_Remote_Work_Security_Policy_for_AEC_Firms",
+        "section": "Remote Work Security Policy for AEC Firms > 11. Disclaimer",
+        "score": 0.12440025434048475,
+        "text": "This policy covers the firm's requirements for working outside the office. It doesn't replace the firm's Acceptable Use Policy, BYOD Policy, or project-specific security requirements. If a client contract imposes stricter remote work requirements, the stricter requirement applies.\n\n---"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 4,
+        "chunk_id": "POL015_OPEN_IT_POLICY_LIBRARY_CH0011",
+        "document_name": "POL015_Open_IT_Policy_Library",
+        "section": "Open IT Policy Library > Current Policies > Shared References",
+        "score": 0.1232310645457676,
+        "text": "| Document | Status | Description |\n|----------|--------|-------------|\n| [Password Policy Best Practice Tracker](policies/references/Password-Policy-Best-Practices.md) | Published | Side-by-side comparison of current NIST, Microsoft, and CIS password and authentication guidance. Replaces outdated \"change every 90 days\" advice. |"
+    },
+    {
+        "query": "What are the password requirements?",
+        "rank": 5,
+        "chunk_id": "POL008_BYOD_POLICY_CH0004",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 4. Device Requirements",
+        "score": 0.1159761603928508,
+        "text": "Before IT will approve a personal device for company use, it must meet these minimum requirements:"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 1,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0001",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 1. What This Is",
+        "score": 0.17258557292157592,
+        "text": "This is a checklist for IT teams and managers to follow when someone leaves the company — whether they resign, are terminated, or a contractor's engagement ends. It covers everything from disabling accounts to recovering hardware and transferring data.\n\nOffboarding is where most small and mid-sized companies drop the ball. A departing employee's accounts stay active for days or weeks. Their laptop sits in a drawer with client data on it. Shared passwords they knew never get rotated. Every one of these is a security risk — and some of them are compliance risks too.\n\nThis checklist makes sure nothing gets missed. The goal is simple: when someone leaves, their access ends immediately, their data is preserved for the company, and their equipment is recovered and wiped."
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 2,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0002",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 1. What This Is",
+        "score": 0.08558113151008773,
+        "text": ". this checklist makes sure nothing gets missed. the goal is simple : when someone leaves, their access ends immediately, their data is preserved for the company, and their equipment is recovered and wiped.\n\n!!! warning \"Important\"\n    Offboarding should start the moment a departure is confirmed — not on the employee's last day. For involuntary terminations, account disabling should happen simultaneously with the termination conversation. Coordinate with HR in advance.\n\n!!! tip \"Company administrators\"\n    Customize this checklist for your company's tools and environment. The companion [IT Onboarding Checklist](IT-Onboarding-Checklist.md) covers the setup process for new hires.\n\n---"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 3,
+        "chunk_id": "POL012_IT_ONBOARDING_CHECKLIST_CH0002",
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "section": "IT Onboarding Checklist > 1. What This Is",
+        "score": 0.07828794954768802,
+        "text": "mfa, and no idea where to find the tools they need. this checklist fixes that. customize it for your company ' s tools and environment, then use it every time someone joins.\n\n!!! tip \"Company administrators\"\n    This checklist is a starting template. Go through it once and fill in the specifics for your company — your tools, your platforms, your policies. Then use it as a repeatable process for every new hire. The companion [IT Offboarding Checklist](IT-Offboarding-Checklist.md) covers the reverse process when someone leaves.\n\n---"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 4,
+        "chunk_id": "POL011_IT_OFFBOARDING_CHECKLIST_CH0014",
+        "document_name": "POL011_IT_Offboarding_Checklist",
+        "section": "IT Offboarding Checklist > 4. Data Preservation and Transfer > 4.2 Files and Documents",
+        "score": 0.0671169911033934,
+        "text": "- [ ] Transfer ownership of files in cloud storage (OneDrive, Google Drive, Dropbox) to the employee's manager or a designated team member\n- [ ] Check for locally stored files on the employee's laptop before wiping — copy anything that should be preserved to company storage\n- [ ] Review and transfer ownership of any shared folders or document libraries the employee created"
+    },
+    {
+        "query": "What happens when an employee leaves the company?",
+        "rank": 5,
+        "chunk_id": "POL008_BYOD_POLICY_CH0016",
+        "document_name": "POL008_BYOD_Policy",
+        "section": "BYOD Policy > 8. Offboarding",
+        "score": 0.06700756771131718,
+        "text": "When you leave the company — or when your BYOD approval is revoked — the following happens:\n\n1. IT revokes access to company email, VPN, cloud storage, and all company-managed applications.\n2. If the device has an MDM profile, IT removes it (which may wipe the work container).\n3. You must delete any company data remaining on the device — client files, downloaded emails, cached documents.\n4. Any company-licensed software on the device must be uninstalled.\n\nThis applies regardless of whether you're leaving voluntarily or involuntarily. If you're terminated, access revocation may happen immediately — before you're notified.\n\n---"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 1,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0005",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 3. Incident Response Team > 3.2 External Contacts",
+        "score": 0.3630804754064065,
+        "text": "Fill these in now, not during an incident:"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 2,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0005",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 3. Incident Response Team > 3.2 External Contacts",
+        "score": 0.3630804754064065,
+        "text": "Fill these in now, not during an incident:"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 3,
+        "chunk_id": "POL004_INCIDENT_RESPONSE_PLAN_FOR_AEC_FIRMS_CH0001",
+        "document_name": "POL004_Incident_Response_Plan_for_AEC_Firms",
+        "section": "Incident Response Plan for AEC Firms > 1. Purpose",
+        "score": 0.11390813167913769,
+        "text": "This document is a starter incident response plan — a framework your firm can customize, not a finished product. It outlines the basic steps every firm should be prepared to take when a security incident occurs: a ransomware attack, a data breach, a compromised account, a lost device with project data, or any other event that threatens the firm's data or systems.\n\nMost AEC firms don't have a dedicated security team. That's fine — but you still need a plan. When an incident happens, you don't have time to figure out who does what. This plan gives you that structure.\n\n!!! warning \"Important\"\n    This is a starting framework. Every firm should customize it for their specific environment, insurance requirements, and legal obligations. Have your legal counsel and insurance broker review this plan before adopting it.\n\n---"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 4,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0001",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 1. Purpose",
+        "score": 0.11238068670945109,
+        "text": "This document is a starter incident response plan — a framework your company can customize, not a finished product. It outlines the basic steps every company should be prepared to take when a security incident occurs: a ransomware attack, a data breach, a compromised account, a lost device with client data, or any other event that threatens the company's data or systems.\n\nMost small and mid-sized companies don't have a dedicated security team. That's fine — but you still need a plan. When an incident happens, you don't have time to figure out who does what. This plan gives you that structure.\n\n!!! warning \"Important\"\n    This is a starting framework. Every company should customize it for their specific environment, insurance requirements, and legal obligations. Have your legal counsel and insurance broker review this plan before adopting it.\n\n---"
+    },
+    {
+        "query": "How should a security incident be reported?",
+        "rank": 5,
+        "chunk_id": "POL009_INCIDENT_RESPONSE_PLAN_CH0013",
+        "document_name": "POL009_Incident_Response_Plan",
+        "section": "Incident Response Plan > 5. Response Phases > Phase 1 Detection and Reporting",
+        "score": 0.1123075449305787,
+        "text": "**Who reports:** Anyone at the company. Every employee should know how to report a suspected incident.\n\n**How to report:** [INSERT IT CONTACT: email/Slack/phone]\n\n**What to include in a report:**\n\n- What happened (what you saw, what you did, what seems wrong)\n- When it happened (as precisely as possible)\n- What systems or data are affected\n- Whether you clicked anything, entered credentials, or opened attachments\n- Screenshots if possible\n\n**Rule:** Report first, investigate later. Employees should never try to investigate or fix a security incident on their own. Fast reporting is not punished — delayed reporting creates real risk."
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 1,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0001",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 1. What This Is",
+        "score": 0.3097504007668544,
+        "text": "This is a reference page that compares common multi-factor authentication (MFA) methods side by side — rated on phishing resistance, user friction, cost, and how practical they are for small and mid-sized businesses.\n\nMFA is the single most effective thing a company can do to prevent account compromise. All three major authorities (NIST, Microsoft, and CIS) agree on that. But not all MFA methods offer the same level of protection. SMS codes and authenticator apps are far better than passwords alone, but they can still be phished. Hardware keys and passkeys are in a different league — they're resistant to phishing by design.\n\nThis page helps you decide which MFA methods to deploy, where to prioritize, and what to push toward over time.\n\n---"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 2,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0037",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > Microsoft",
+        "score": 0.2156560889841298,
+        "text": "- [Microsoft Entra ID: Authentication Methods](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods) — Detailed guide to all supported MFA methods\n- [Microsoft: Phishing-Resistant MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths) — Authentication strengths and conditional access policies"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 3,
+        "chunk_id": "POL013_MFA_METHOD_COMPARISON_PHISHING_RESISTANCE_MATRIX_CH0038",
+        "document_name": "POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix",
+        "section": "MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > CISA",
+        "score": 0.14718669838255483,
+        "text": "- [CISA: Implementing Phishing-Resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) — Federal guidance applicable to any organization\n- [CISA: More Than a Password](https://www.cisa.gov/MFA) — General MFA guidance"
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 4,
+        "chunk_id": "POL012_IT_ONBOARDING_CHECKLIST_CH0011",
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "section": "IT Onboarding Checklist > 4. Security Configuration > 4.1 MFA Enrollment",
+        "score": 0.12476640878766647,
+        "text": "- [ ] Enroll the new hire in multi-factor authentication on their primary account before they access any company resources\n- [ ] Preferred method: authenticator app (Microsoft Authenticator, Google Authenticator, or other) with number matching enabled, or hardware security key for admin/executive roles\n- [ ] Register a backup MFA method (backup codes, secondary device, or backup hardware key)\n- [ ] Verify MFA is working before proceeding with the rest of onboarding\n\nFor guidance on choosing MFA methods, see the [MFA Method Comparison](MFA-Method-Comparison.md)."
+    },
+    {
+        "query": "Which MFA methods are resistant to phishing?",
+        "rank": 5,
+        "chunk_id": "POL012_IT_ONBOARDING_CHECKLIST_CH0015",
+        "document_name": "POL012_IT_Onboarding_Checklist",
+        "section": "IT Onboarding Checklist > 5. Permissions and Access Levels > 5.2 Admin Access",
+        "score": 0.09821930420722579,
+        "text": "- [ ] If the role requires admin access to any system, document the justification\n- [ ] Admin accounts should use phishing-resistant MFA (hardware key or device-bound passkey)\n- [ ] If possible, set up a separate admin account rather than granting admin rights to the user's daily account"
+    }
+]

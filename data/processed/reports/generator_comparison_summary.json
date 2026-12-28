@@ -1,0 +1,74 @@
+{
+    "project": "NeuraDesk",
+    "evaluation_type": "Groq_vs_DSPy",
+    "total_cases": 35,
+    "automatic": {
+        "Groq": {
+            "attempts": 35,
+            "successful_answers": 33,
+            "empty_answers": 2,
+            "success_rate_percent": 94.29,
+            "average_latency_all_attempts": 8.063,
+            "average_latency_successful_answers": 8.262,
+            "median_latency": 8.073
+        },
+        "DSPy": {
+            "attempts": 35,
+            "successful_answers": 34,
+            "empty_answers": 1,
+            "success_rate_percent": 97.14,
+            "average_latency_all_attempts": 26.189,
+            "average_latency_successful_answers": 26.189,
+            "median_latency": 11.945
+        },
+        "paired_latency": {
+            "paired_cases": 33,
+            "groq_average_seconds": 8.262,
+            "dspy_average_seconds": 26.413,
+            "dspy_latency_change_percent": 219.7
+        }
+    },
+    "quality": {
+        "Groq": {
+            "faithfulness_percent": 66.67,
+            "completeness_percent": 66.67,
+            "unsupported_claim_rate_percent": 33.33,
+            "abstention_accuracy_percent": 100.0,
+            "reviewed_claims": 3,
+            "reviewed_facts": 3,
+            "reviewed_abstention_cases": 1
+        },
+        "DSPy": {
+            "faithfulness_percent": 100.0,
+            "completeness_percent": 100.0,
+            "unsupported_claim_rate_percent": 0.0,
+            "abstention_accuracy_percent": 100.0,
+            "reviewed_claims": 3,
+            "reviewed_facts": 3,
+            "reviewed_abstention_cases": 1
+        }
+    },
+    "retrieval": {
+        "expected_document_recall_at_5_percent": 81.82,
+        "cases_with_all_expected_documents_retrieved": 28,
+        "total_cases": 35
+    },
+    "manual_label_counts": {
+        "Groq": {
+            "supported_claims": 2,
+            "unsupported_claims": 1,
+            "covered_facts": 2,
+            "missed_facts": 1,
+            "correct_abstentions": 1,
+            "incorrect_abstentions": 0
+        },
+        "DSPy": {
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "covered_facts": 3,
+            "missed_facts": 0,
+            "correct_abstentions": 1,
+            "incorrect_abstentions": 0
+        }
+    }
+}

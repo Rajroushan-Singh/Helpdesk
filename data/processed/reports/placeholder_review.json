@@ -1,0 +1,194 @@
+[
+  {
+    "document_id": "POL001",
+    "document_name": "Acceptable Use Policy for AEC Firms",
+    "processed_filename": "POL001_Acceptable_Use_Policy_for_AEC_Firms.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL002",
+    "document_name": "AI Acceptable Use Policy for AEC Firms",
+    "processed_filename": "POL002_AI_Acceptable_Use_Policy_for_AEC_Firms.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL003",
+    "document_name": "BYOD Policy for AEC Firms",
+    "processed_filename": "POL003_BYOD_Policy_for_AEC_Firms.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL004",
+    "document_name": "Incident Response Plan for AEC Firms",
+    "processed_filename": "POL004_Incident_Response_Plan_for_AEC_Firms.md",
+    "placeholder_count": 27,
+    "placeholders": [
+      "[INSERT: typically IT director or managing principal]",
+      "[INSERT: typically IT staff or managed service provider]",
+      "[INSERT: typically firm principal or operations manager]",
+      "[INSERT: firm's legal counsel — identify before an incident happens]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT local field office]",
+      "[INSERT]",
+      "[INSERT your state's AG office]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT IT CONTACT: email/Slack/phone]",
+      "[INSERT: e.g., daily incremental, weekly full]",
+      "[INSERT: e.g., cloud backup to Azure/AWS, offsite NAS, tape]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL005",
+    "document_name": "Remote Work Security Policy for AEC Firms",
+    "processed_filename": "POL005_Remote_Work_Security_Policy_for_AEC_Firms.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL006",
+    "document_name": "Acceptable Use Policy",
+    "processed_filename": "POL006_Acceptable_Use_Policy.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL007",
+    "document_name": "AI Acceptable Use Policy",
+    "processed_filename": "POL007_AI_Acceptable_Use_Policy.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL008",
+    "document_name": "BYOD Policy",
+    "processed_filename": "POL008_BYOD_Policy.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL009",
+    "document_name": "Incident Response Plan",
+    "processed_filename": "POL009_Incident_Response_Plan.md",
+    "placeholder_count": 27,
+    "placeholders": [
+      "[INSERT: typically IT director or senior manager]",
+      "[INSERT: typically IT staff or managed service provider]",
+      "[INSERT: typically executive or operations manager]",
+      "[INSERT: company's legal counsel — identify before an incident happens]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT local field office]",
+      "[INSERT]",
+      "[INSERT your state's AG office]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT IT CONTACT: email/Slack/phone]",
+      "[INSERT: e.g., daily incremental, weekly full]",
+      "[INSERT: e.g., cloud backup to Azure/AWS, offsite NAS, tape]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL010",
+    "document_name": "Remote Work Security Policy",
+    "processed_filename": "POL010_Remote_Work_Security_Policy.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT IT CONTACT: email/Slack/phone]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL011",
+    "document_name": "IT Offboarding Checklist",
+    "processed_filename": "POL011_IT_Offboarding_Checklist.md",
+    "placeholder_count": 6,
+    "placeholders": [
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL012",
+    "document_name": "IT Onboarding Checklist",
+    "processed_filename": "POL012_IT_Onboarding_Checklist.md",
+    "placeholder_count": 6,
+    "placeholders": [
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]",
+      "[INSERT]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  },
+  {
+    "document_id": "POL015",
+    "document_name": "Open IT Policy Library",
+    "processed_filename": "POL015_Open_IT_Policy_Library.md",
+    "placeholder_count": 1,
+    "placeholders": [
+      "[INSERT` placeholders** — a few fields require your firm-specific information.\n4. **Review with your leadership and legal counsel** before adding to your employee handbook. These policies are templates, not legal advice.\n5. **Keep the attribution header** — it helps other firms find these resources. The header includes a link back to this repository and to Sorted Solution.\n\n## How to Contribute\n\nContributions are welcome. If you have improvements, corrections, or new policy suggestions:\n\n1. **Open an issue** to discuss the change before submitting a pull request.\n2. **Pull requests** should include a clear description of what changed and why.\n3. **Vendor-specific claims** (data handling, licensing, DPA terms) must include a link to the vendor's current documentation. We do not accept unverified vendor claims.\n4. **Tone and audience:** All policies are written for employees, contractors, and subconsultants — not for firm owners or IT administrators (except in clearly marked `Firms:` sections). Maintain this voice in contributions.\n5. **No proprietary content:** Do not submit policies that contain your firm's confidential information, client names, or internal procedures.\n\n## Attribution\n\nEvery policy in this library carries a header attributing it to the **Open IT Policy Library by Sorted Solution**. If you fork, copy, or incorporate these policies into your employee handbook:\n\n- Please retain the attribution header.\n- You are free to modify the policies to fit your organization.\n- Attribution is appreciated but not legally required beyond the terms of the license below.\n\n## License\n\nThis work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)]"
+    ],
+    "review_note": "Replace with organization-specific information or ensure the assistant treats it as unspecified."
+  }
+]

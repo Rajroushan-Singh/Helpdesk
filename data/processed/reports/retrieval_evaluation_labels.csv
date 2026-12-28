@@ -1,0 +1,246 @@
+﻿query,candidate_id,document_name,section,text,faiss_rank,faiss_score,hybrid_rank,dense_score,bm25_score,rrf_score,rerank_score,relevance
+What should an employee do if their laptop is stolen?,2bb1c804ce8c,POL006_Acceptable_Use_Policy,Acceptable Use Policy > 8. Physical Security,"- Don't leave company laptops unattended in vehicles, public spaces, or unsecured areas.
+- Lock your workstation when you leave your desk — even for a few minutes.
+- Report lost or stolen devices to IT immediately — within 1 hour if possible. The faster IT knows, the faster they can remotely wipe the device and secure company data.
+- Don't let unauthorized individuals tailgate into the office or access server rooms, network closets, or IT storage areas.
+
+---",1,0.720335424,1,0.720335424,,0.016393443,4.040276527,1
+What should an employee do if their laptop is stolen?,c38937c3ffb9,POL001_Acceptable_Use_Policy_for_AEC_Firms,Acceptable Use Policy for AEC Firms > 8. Physical Security,"- Don't leave firm laptops unattended in vehicles, public spaces, or unsecured areas on project sites.
+- Lock your workstation when you leave your desk — even for a few minutes.
+- Report lost or stolen devices to IT immediately — within 1 hour if possible. The faster IT knows, the faster they can remotely wipe the device and secure firm data.
+- Don't let unauthorized individuals tailgate into the office or access server rooms, network closets, or IT storage areas.
+
+---",2,0.694391489,2,0.694391489,,0.016129032,3.366169453,
+What should an employee do if their laptop is stolen?,6849a20a3c3b,POL010_Remote_Work_Security_Policy,Remote Work Security Policy > 8. Incident Reporting While Remote,"The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+Remote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen on a Friday afternoon, IT needs to know right away — not Monday morning.
+
+!!! tip ""Company administrators""
+    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.
+
+---",3,0.639046669,3,0.639046669,,0.015873016,3.148760319,
+What should an employee do if their laptop is stolen?,fb2e2de869a4,POL010_Remote_Work_Security_Policy,Remote Work Security Policy > 5. Physical Security > 5.2 Travel and Public Spaces,"- Never leave a company laptop unattended in a car, hotel room (unless in a safe), conference room, or airport.
+- Use a privacy screen on your laptop when working in public spaces — especially on planes and in co-working spaces.
+- Don't discuss confidential client or business information on phone calls in public places where you can be overheard. This includes airport gates, coffee shops, and shared co-working areas.
+- When working from a client's office, follow their physical security requirements in addition to the company's.
+
+---",4,0.638375759,,,,,,
+What should an employee do if their laptop is stolen?,f0c3dfc3d70e,POL005_Remote_Work_Security_Policy_for_AEC_Firms,Remote Work Security Policy for AEC Firms > 8. Incident Reporting While Remote,"The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+Remote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen from a site trailer on a Friday afternoon, IT needs to know right away — not Monday morning.
+
+!!! tip ""Firm administrators""
+    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.
+
+---",5,0.622656822,4,0.622656822,,0.015384615,2.462785959,
+What should an employee do if their laptop is stolen?,a86c620cf20d,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 4. Data Preservation and Transfer > 4.2 Files and Documents,"- [ ] Transfer ownership of files in cloud storage (OneDrive, Google Drive, Dropbox) to the employee's manager or a designated team member
+- [ ] Check for locally stored files on the employee's laptop before wiping — copy anything that should be preserved to company storage
+- [ ] Review and transfer ownership of any shared folders or document libraries the employee created",,,5,0.510312438,8.946181583,0.029709507,0.580890834,
+How can employees access the company VPN?,4699bce6181b,POL010_Remote_Work_Security_Policy,Remote Work Security Policy > 3. Network Security > 3.1 VPN Required,"Always use the company's VPN when accessing company resources from outside the office. This includes email, cloud storage, client files, and any internal systems.
+
+The VPN encrypts your connection so that even if the network you're on is compromised, your data stays protected. Don't access company resources without it — even from your home network.
+
+!!! tip ""Company administrators""
+    Specify your VPN solution and enrollment process here. Include: how to install the VPN client, how to connect, who to contact if it's not working, and any split-tunneling policies.",1,0.740431368,1,0.740431368,11.7714935,0.032786885,6.099231243,
+How can employees access the company VPN?,45b65227d4fa,POL005_Remote_Work_Security_Policy_for_AEC_Firms,Remote Work Security Policy for AEC Firms > 3. Network Security > 3.1 VPN Required,"Always use the firm's VPN when accessing firm resources from outside the office. This includes email, cloud storage, project files, and any internal systems.
+
+The VPN encrypts your connection so that even if the network you're on is compromised, your data stays protected. Don't access firm resources without it — even from your home network.
+
+!!! tip ""Firm administrators""
+    Specify your VPN solution and enrollment process here. Include: how to install the VPN client, how to connect, who to contact if it's not working, and any split-tunneling policies.",2,0.699704885,5,0.699704885,10.02790543,0.031754032,3.32123208,
+How can employees access the company VPN?,983f5014a84f,POL006_Acceptable_Use_Policy,Acceptable Use Policy > 7. Network and Internet Use,"- The company's network is monitored. IT can see what devices are connected and what traffic is flowing through the network.
+- Don't use the company's network for high-bandwidth personal activities (streaming, large personal downloads, torrenting) that degrade performance for everyone.
+- Don't attempt to access the company's network infrastructure (routers, switches, firewalls, servers) unless you're authorized IT staff.
+- When working remotely, use the company VPN to access company resources.
+
+---",3,0.680787861,2,0.680787861,9.454017075,0.031257631,4.766611576,
+How can employees access the company VPN?,6c89616a5bfe,POL006_Acceptable_Use_Policy,Acceptable Use Policy > 5. Unacceptable Use,"the following are never acceptable, regardless of the circumstances :
+
+1. accessing, downloading, storing, or distributing illegal content on company systems 2. using company resources to harass, threaten, or discriminate against anyone 3. attempting to bypass security controls, firewalls, content filters, or access restrictions 4. connecting unauthorized devices to the company ' s network ( personal routers, network switches, wireless access points ) 5. using company systems for personal commercial activity, side businesses, or freelance work 6. sharing company credentials, vpn access, or software licenses with anyone outside the company ( including family members ) 7. installing unauthorized remote access tools ( teamviewer, anydesk, personal vpn clients ) on company devices 8. disabling, uninstalling, or interfering with endpoint protection software, device management, or security tools 9. connecting to the company network from a device that doesn ' t meet the company",4,0.609212041,,,,,,
+How can employees access the company VPN?,2.60543E+11,POL008_BYOD_Policy,BYOD Policy > 2. Scope,"This policy applies to anyone who uses a personally owned device to access the company's resources — employees, contractors, consultants, and interns.
+
+""Company resources"" includes:
+
+- Company email (Microsoft 365, Google Workspace)
+- Cloud storage and collaboration platforms (SharePoint, OneDrive, Dropbox, Google Drive, Slack, Teams)
+- The company's VPN
+- Company-managed applications and project management tools
+- Any system you log into with company credentials
+
+This policy does **not** cover company-owned devices that employees take home — those are covered by the company's Acceptable Use Policy.
+
+---",5,0.58275187,4,0.58275187,10.0348483,0.031257631,4.459058762,
+How can employees access the company VPN?,0c154e1fc8a2,POL008_BYOD_Policy,BYOD Policy > 6. Security Responsibilities,"company data into personal apps. 5. * * connect securely. * * use the company vpn when accessing company resources over the internet. don ' t access company email or files over public wi
+
+- fi without the vpn. 6. * * let it help with issues. * * if your device has a security problem ( malware, suspicious behavior ), tell it. they can help without accessing your personal data in most cases.
+
+---",,,3,0.557036757,10.25692818,0.030621786,4.679567814,
+What are the password requirements?,2152763ff3db,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 3. What This Means for Your Company > Stop doing these things,"8 - character password with special characters. - * * stop allowing short passwords. * * if you ' re still accepting 8 - character passwords without mfa, every authority says you ' re below
+
+the minimum acceptable standard.",1,0.580675125,2,0.580675125,,0.016393443,-0.494350314,
+What are the password requirements?,5bc3942928b4,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance,"| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |
+|---|---|---|---|
+| **Minimum password length** | 15 characters (no MFA) / 8 characters (with MFA) | 8 characters (system minimum, not customizable); **14 characters recommended** | 14 characters (no MFA) / 8 characters (with MFA) |",2,0.574917674,,,,,,
+What are the password requirements?,e7fe5e50c9a4,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance,"organization - specific passwords. | | * * maximum password length * * | support at least 64 characters. | 256 characters. | no explicit maximum specified. support long passphrases. |
+
+| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |
+|---|---|---|---|
+| **Passphrases** | Encouraged. Long, memorable phrases are stronger than short complex passwords. | Supported but not specifically promoted. | Explicitly recommended over traditional passwords. |
+| **Password managers** | Supported. Allow paste in password fields. | Not explicitly addressed in policy docs. | Recommended. |
+| **Account lockout** | Not explicitly specified; rate limiting recommended. | 10 failed attempts â†’ 1-minute Smart Lockout. | 5 failed attempts â†’ lockout (duration at company discretion). |",3,0.557286501,,,,,,
+What are the password requirements?,1a3b55682097,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance,"portal access as of october 2026. security defaults ( which includes mfa ) enabled by default for new tenants. | strongly recommended. recognized as the "" most secure user authentication method available. "" |
+
+| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |
+|---|---|---|---|
+| **Banned / blocked passwords** | Required. Must block commonly used, expected, and breached passwords. | Built in. Global banned list + customizable list (up to 1,000 terms). Checked at creation, change, and reset. | Required. Block bad, breached, and organization-specific passwords. |
+| **Maximum password length** | Support at least 64 characters. | 256 characters. | No explicit maximum specified. Support long passphrases. |",4,0.552879572,4,0.552879572,,0.015625,-1.912282705,
+What are the password requirements?,ebcdc81ad230,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 3. What This Means for Your Company > Start doing these things,"horse battery staple "" is easier to remember and harder to crack than "" p @ ssw0rd! "". encourage employees to use passphrases — 4 - 5 random words strung together.
+
+- * * support password managers. * * don ' t block paste in password fields. encourage employees to use a password manager so they can maintain unique, long passwords for every service. - * * set your minimum to at least 14 characters * * for any account that doesn ' t have mfa. if mfa is enabled, 8 characters is acceptable per nist and cis, but 14 + is still better.",5,0.548903942,,,,,,
+What are the password requirements?,8cdf0387112d,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 3. What This Means for Your Company > The Microsoft complexity problem,"There's a well-known tension between NIST/CIS guidance and Microsoft's implementation. NIST and CIS say **don't require complexity rules** — just enforce length. But Microsoft Entra ID (Azure AD) has **fixed, non-customizable complexity requirements**: passwords must include 3 of 4 character categories. You can't turn this off.
+
+This isn't a reason to skip MFA or other improvements. Work within Microsoft's constraints and focus on what you can control: minimum length (push for 14+), MFA enforcement, banned password lists, and eliminating mandatory rotation. The complexity requirement is a minor annoyance, not a dealbreaker.
+
+---",,,1,,5.862439435,0.01369863,1.278474927,
+What are the password requirements?,f815dff6deac,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 4. Recommended Baseline for SMBs,"based on the consensus across all three authorities, here ' s a practical baseline for small and mid - sized businesses :
+
+| Setting | Recommendation |
+|---------|---------------|
+| Minimum password length | 14 characters (12 absolute minimum with MFA) |
+| Complexity rules | Follow your platform's defaults. Don't add extra rules beyond what the system requires. |
+| Password expiration | Never expire. Change only on evidence of compromise. |
+| MFA | Required for all users, all applications. Phishing-resistant MFA (FIDO2, passkeys) preferred when available. |
+| Banned passwords | Enable your platform's built-in banned password list. Add company-specific terms. |
+| Account lockout | 5-10 failed attempts â†’ lockout for 15-30 minutes. |",,,3,0.536484838,6.130525898,0.029644269,-1.276147962,
+What are the password requirements?,99965ad3581c,POL014_Password_Policy_Best_Practice_Tracker,Password Policy Best Practice Tracker > 2. The Big Three: Current Guidance at a Glance,"* * not customizable * * in entra id. | none for mfa - enabled accounts. for password - only : a number or special character is recommended but not rigidly required. |
+
+| Recommendation | NIST SP 800-63B (Rev 4) | Microsoft (Entra ID / M365) | CIS Controls v8 + CIS Password Guide |
+|---|---|---|---|
+| **Mandatory password rotation** | **No.** Only change if evidence of compromise. | **No.** Passwords set to ""never expire"" by default and recommended. | **No.** Only change if evidence of compromise. Prevent rapid changes (24-hour minimum between changes). |",,,5,0.415204525,,0.0125,-2.782118797,
+What happens when an employee leaves the company?,133f70e5e21e,POL008_BYOD_Policy,BYOD Policy > 8. Offboarding,"When you leave the company — or when your BYOD approval is revoked — the following happens:
+
+1. IT revokes access to company email, VPN, cloud storage, and all company-managed applications.
+2. If the device has an MDM profile, IT removes it (which may wipe the work container).
+3. You must delete any company data remaining on the device — client files, downloaded emails, cached documents.
+4. Any company-licensed software on the device must be uninstalled.
+
+This applies regardless of whether you're leaving voluntarily or involuntarily. If you're terminated, access revocation may happen immediately — before you're notified.
+
+---",1,0.634468138,3,0.634468138,10.44544332,0.032786885,3.693681717,
+What happens when an employee leaves the company?,1341a20f4e3f,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 2. Immediate Actions (Day of Departure),"These steps should happen on the employee's last day — or, for involuntary terminations, at the time of the termination meeting. Don't wait until the next business day.",2,0.561450005,,,,,,
+What happens when an employee leaves the company?,80e0094402b5,POL003_BYOD_Policy_for_AEC_Firms,BYOD Policy for AEC Firms > 8. Offboarding,"When you leave the firm — or when your BYOD approval is revoked — the following happens:
+
+1. IT revokes access to firm email, VPN, cloud storage, and all firm-managed applications.
+2. If the device has an MDM profile, IT removes it (which may wipe the work container).
+3. You must delete any firm data remaining on the device — project files, downloaded emails, cached documents, screenshots of project data.
+4. Any firm-licensed software on the device must be uninstalled.
+
+This applies regardless of whether you're leaving voluntarily or involuntarily. If you're terminated, access revocation may happen immediately — before you're notified.
+
+---",3,0.554341435,4,0.554341435,8.595062138,0.029571646,0.154918253,
+What happens when an employee leaves the company?,321a135426a2,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 1. What This Is,"This is a checklist for IT teams and managers to follow when someone leaves the company — whether they resign, are terminated, or a contractor's engagement ends. It covers everything from disabling accounts to recovering hardware and transferring data.
+
+Offboarding is where most small and mid-sized companies drop the ball. A departing employee's accounts stay active for days or weeks. Their laptop sits in a drawer with client data on it. Shared passwords they knew never get rotated. Every one of these is a security risk — and some of them are compliance risks too.
+
+This checklist makes sure nothing gets missed. The goal is simple: when someone leaves, their access ends immediately, their data is preserved for the company, and their equipment is recovered and wiped.",4,0.512239337,1,0.512239337,9.606453265,0.03125,5.226839542,
+What happens when an employee leaves the company?,ac486ee0f6ae,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 4. Data Preservation and Transfer > 4.1 Email,"- [ ] Export or archive the departing employee's mailbox according to your retention policy
+- [ ] Set up email forwarding or auto-reply for an appropriate period (typically 30–90 days)
+- [ ] Transfer ownership of any shared mailboxes the employee managed",5,0.487585068,,,,,,
+What happens when an employee leaves the company?,bb5a4fde2a7d,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 1. What This Is,". this checklist makes sure nothing gets missed. the goal is simple : when someone leaves, their access ends immediately, their data is preserved for the company, and their equipment is recovered and wiped.
+
+!!! warning ""Important""
+    Offboarding should start the moment a departure is confirmed — not on the employee's last day. For involuntary terminations, account disabling should happen simultaneously with the termination conversation. Coordinate with HR in advance.
+
+!!! tip ""Company administrators""
+    Customize this checklist for your company's tools and environment. The companion [IT Onboarding Checklist](IT-Onboarding-Checklist.md) covers the setup process for new hires.
+
+---",,,2,0.411597311,8.717173664,0.028174603,4.264754295,
+What happens when an employee leaves the company?,881e57847338,POL011_IT_Offboarding_Checklist,IT Offboarding Checklist > 6. Involuntary Termination Considerations,"employee knew before or immediately after the termination meeting - [ ] review recent access logs for any unusual activity ( large file downloads, email forwarding rules, data exports ) in the days leading up to termination
+
+!!! warning ""Important""
+    For high-risk terminations (employees with admin access, employees leaving under contentious circumstances, or situations involving suspected data theft), consider engaging your managed IT provider or a security professional to assist with the offboarding and to conduct a review of recent account activity.
+
+---",,,5,0.426425159,,0.014084507,-0.092946209,
+How should a security incident be reported?,a46d79b010e2,POL009_Incident_Response_Plan,Incident Response Plan > 5. Response Phases > Phase 1 Detection and Reporting,"**Who reports:** Anyone at the company. Every employee should know how to report a suspected incident.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+**What to include in a report:**
+
+- What happened (what you saw, what you did, what seems wrong)
+- When it happened (as precisely as possible)
+- What systems or data are affected
+- Whether you clicked anything, entered credentials, or opened attachments
+- Screenshots if possible
+
+**Rule:** Report first, investigate later. Employees should never try to investigate or fix a security incident on their own. Fast reporting is not punished — delayed reporting creates real risk.",1,0.660974443,1,0.660974443,9.614019341,0.032786885,7.554415703,
+How should a security incident be reported?,7a76b533db18,POL004_Incident_Response_Plan_for_AEC_Firms,Incident Response Plan for AEC Firms > 5. Response Phases > Phase 1 Detection and Reporting,"**Who reports:** Anyone at the firm. Every employee should know how to report a suspected incident.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+**What to include in a report:**
+
+- What happened (what you saw, what you did, what seems wrong)
+- When it happened (as precisely as possible)
+- What systems or data are affected
+- Whether you clicked anything, entered credentials, or opened attachments
+- Screenshots if possible
+
+**Rule:** Report first, investigate later. Employees should never try to investigate or fix a security incident on their own. Fast reporting is not punished — delayed reporting creates real risk.",2,0.653403699,2,0.653403699,9.614019341,0.032258065,7.491180897,
+How should a security incident be reported?,2fbe95abfb36,POL009_Incident_Response_Plan,Incident Response Plan > 4. Incident Classification,Not every security event is a full-blown incident. This classification helps you decide how to respond.,3,0.627231479,,,,,,
+How should a security incident be reported?,2eeea6d44c7b,POL004_Incident_Response_Plan_for_AEC_Firms,Incident Response Plan for AEC Firms > 4. Incident Classification,Not every security event is a full-blown incident. This classification helps you decide how to respond.,4,0.627231479,,,,,,
+How should a security incident be reported?,cc3e23c8a141,POL004_Incident_Response_Plan_for_AEC_Firms,Incident Response Plan for AEC Firms > 6. Client Notification,", and what they should do. don ' t speculate about things you don ' t yet know. 5. * * document everything. * * every client communication about the incident should be documented.
+
+---",5,0.60289216,,,,,,
+How should a security incident be reported?,f0c3dfc3d70e,POL005_Remote_Work_Security_Policy_for_AEC_Firms,Remote Work Security Policy for AEC Firms > 8. Incident Reporting While Remote,"The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+Remote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen from a site trailer on a Friday afternoon, IT needs to know right away — not Monday morning.
+
+!!! tip ""Firm administrators""
+    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.
+
+---",,,3,0.566716671,6.613291343,0.02707152,5.948880672,
+How should a security incident be reported?,6849a20a3c3b,POL010_Remote_Work_Security_Policy,Remote Work Security Policy > 8. Incident Reporting While Remote,"The same incident reporting requirements apply whether you're in the office or working remotely. If something goes wrong — lost device, suspicious email, possible security breach — report it to IT immediately.
+
+**How to report:** [INSERT IT CONTACT: email/Slack/phone]
+
+Remote incidents can be harder for IT to respond to, so fast reporting is even more important. If your laptop is stolen on a Friday afternoon, IT needs to know right away — not Monday morning.
+
+!!! tip ""Company administrators""
+    Insert your actual IT contact method above. Consider whether you need a separate after-hours contact for remote incident reporting.
+
+---",,,4,0.5475595,6.710312459,0.027027027,5.900816441,
+How should a security incident be reported?,708aaa939246,POL009_Incident_Response_Plan,Incident Response Plan > 1. Purpose,"This document is a starter incident response plan — a framework your company can customize, not a finished product. It outlines the basic steps every company should be prepared to take when a security incident occurs: a ransomware attack, a data breach, a compromised account, a lost device with client data, or any other event that threatens the company's data or systems.
+
+Most small and mid-sized companies don't have a dedicated security team. That's fine — but you still need a plan. When an incident happens, you don't have time to figure out who does what. This plan gives you that structure.
+
+!!! warning ""Important""
+    This is a starting framework. Every company should customize it for their specific environment, insurance requirements, and legal obligations. Have your legal counsel and insurance broker review this plan before adopting it.
+
+---",,,5,,7.896107895,0.014705882,3.376484632,
+Which MFA methods are resistant to phishing?,ac7490360724,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 3. Understanding Phishing Resistance,"Not all MFA stops phishing. Here's why it matters.
+
+A **phishable** MFA method is one where an attacker can trick you into handing over your second factor. The classic attack: you get a fake login page that looks exactly like Microsoft 365. You enter your password and your SMS code. The attacker relays both to the real site in real time and takes over your session. This is called an adversary-in-the-middle (AitM) attack, and it works against SMS, email OTP, TOTP authenticator apps, and even basic push notifications.",1,0.797189236,4,0.797189236,6.35951397,0.029906956,5.852766037,
+Which MFA methods are resistant to phishing?,453e20ee5e7b,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 1. What This Is,"This is a reference page that compares common multi-factor authentication (MFA) methods side by side — rated on phishing resistance, user friction, cost, and how practical they are for small and mid-sized businesses.
+
+MFA is the single most effective thing a company can do to prevent account compromise. All three major authorities (NIST, Microsoft, and CIS) agree on that. But not all MFA methods offer the same level of protection. SMS codes and authenticator apps are far better than passwords alone, but they can still be phished. Hardware keys and passkeys are in a different league — they're resistant to phishing by design.
+
+This page helps you decide which MFA methods to deploy, where to prioritize, and what to push toward over time.
+
+---",2,0.774886727,1,0.774886727,20.90469876,0.032522475,7.818872452,
+Which MFA methods are resistant to phishing?,5ff2bbab1642,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > CISA,"- [CISA: Implementing Phishing-Resistant MFA](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf) — Federal guidance applicable to any organization
+- [CISA: More Than a Password](https://www.cisa.gov/MFA) — General MFA guidance",3,0.755844414,5,0.755844414,5.912909703,0.028531244,5.155485153,
+Which MFA methods are resistant to phishing?,ea913a7b4fa6,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 7. Sources and Further Reading > Microsoft,"- [Microsoft Entra ID: Authentication Methods](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods) — Detailed guide to all supported MFA methods
+- [Microsoft: Phishing-Resistant MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths) — Authentication strengths and conditional access policies",4,0.718155503,3,0.718155503,11.12046663,0.031498016,6.478280067,
+Which MFA methods are resistant to phishing?,6fe027438102,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 2. The Comparison Matrix,"| Method | Phishing Resistance | User Friction | Per-User Cost | SMB Suitability | Best For |
+|--------|-------------------|---------------|--------------|----------------|----------|
+| **SMS / Text Message** | Low | Low | Free | Good (easy to deploy, but weakest MFA option) | Legacy systems that don't support better options |",5,0.682917953,,,,,,
+Which MFA methods are resistant to phishing?,f5ab443284d5,POL013_MFA_Method_Comparison_Phishing_Resistance_Matrix,MFA Method Comparison & Phishing Resistance Matrix > 3. Understanding Phishing Resistance,"this is called an adversary - in - the - middle ( aitm ) attack, and it works against sms, email otp, totp authenticator apps, and even basic push notifications.
+
+A **phishing-resistant** MFA method is one where the second factor is cryptographically bound to the real website. Hardware security keys and passkeys use the FIDO2/WebAuthn protocol, which checks the domain of the site you're logging into. If you're on a fake site, the key simply won't work — there's nothing for you to accidentally hand over. The authentication happens between the key and the legitimate server, and a fake site can't intercept it.",,,2,0.553953052,,0.013888889,7.271995068,
