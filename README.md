@@ -102,6 +102,38 @@ The architecture connects the role-based React workspaces to the FastAPI API, th
 
 ![Helpdesk full-stack system architecture](docs/helpdesk-architecture.png)
 
+```mermaid
+flowchart TD
+  EMP[Employee] --> UI[React 19 frontend]
+  ADMIN[Administrator] --> UI
+  HUMAN[Support agent] --> UI
+  UI --> API[FastAPI API<br/>JWT and SQLAlchemy]
+
+  API --> INTAKE[Intake Agent]
+  subgraph WORKFLOW[LangGraph support workflow]
+    INTAKE --> CLARIFY[Clarification Agent]
+    CLARIFY --> KNOWLEDGE[Knowledge Agent]
+    KNOWLEDGE --> ACTION[Action Agent]
+    ACTION --> ESCALATION[Escalation Agent]
+    CLARIFY -. missing details .-> WAIT[Pause and save checkpoint]
+    WAIT -. employee reply resumes .-> CLARIFY
+    ACTION -. sensitive mock action .-> APPROVAL[Administrator approval gate]
+    APPROVAL --> ESCALATION
+  end
+
+  CLASSIFIER[scikit-learn classifier] -.-> INTAKE
+  EXTRACTOR[Groq extraction] -.-> INTAKE
+  POLICIES[15 Markdown policy documents] --> RETRIEVAL[Sentence Transformers, FAISS, BM25, rank fusion, reranker]
+  RETRIEVAL --> KNOWLEDGE
+  KNOWLEDGE -. grounded answer .-> GROQ[Groq answer generator]
+
+  ESCALATION -->|handoff| QUEUE[Administrator escalation queue]
+  QUEUE --> ASSIGNED[Assigned support agent]
+  ESCALATION -->|no handoff| DONE[Ticket completed]
+  API --> DB[(SQLite users and tickets)]
+  WORKFLOW --> CHECKPOINT[(SQLite LangGraph checkpoints)]
+```
+
 Editable diagram sources: [Mermaid architecture](docs/helpdesk-architecture.mmd), [architecture visual source](docs/helpdesk-architecture.html), and [animated workflow source](docs/agent-workflow.html).
 
 ## Technology stack
