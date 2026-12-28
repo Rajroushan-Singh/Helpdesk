@@ -27,6 +27,7 @@ The system combines an AI workflow with role-based support operations. It is a d
 - [API routes](#api-routes)
 - [Data and AI components](#data-and-ai-components)
 - [Testing and evaluation](#testing-and-evaluation)
+- [Evaluation results and examples](#evaluation-results-and-examples)
 - [Configuration](#configuration)
 - [Security and privacy](#security-and-privacy)
 - [Screenshots](#screenshots)
@@ -357,7 +358,32 @@ npm test
 npm run build
 ```
 
-The project includes a 45-case RAG evaluation set spanning answer, abstention, and clarification scenarios. It also includes LangSmith experiment utilities and a DSPy-versus-Groq generator comparison. The generator comparison is experimental; small manual review samples are not a broad quality benchmark.
+### Evaluation results and examples
+
+The saved reports measure different parts of the system. The 45-case behavior set, 35-case generator comparison, five-question RAGAS run, and manual review worksheet are separate evaluation artifacts; do not combine their scores.
+
+| Evaluation | Coverage | Result from the saved run |
+| --- | --- | --- |
+| RAG behavior suite | 45 cases: 35 `ANSWER`, 5 `ABSTAIN`, 5 `CLARIFY` | All 35 answer cases have expected supporting-document labels. The 10 remaining cases test abstention and clarification behavior. |
+| Retrieval benchmark | 35 answerable cases | Expected-document Recall@5 was **81.82%**; all expected documents were retrieved in **28/35** cases. |
+| Groq vs. DSPy generation | 35 answerable cases, with the same retrieved context supplied to both generators | Non-empty answers: Groq **33/35 (94.29%)**, DSPy **34/35 (97.14%)**. Average latency across attempts: Groq **8.06 s**, DSPy **26.19 s**. |
+| RAGAS baseline | 5 questions | Faithfulness **0.503** (4/5 valid scores), answer relevancy **0.620**, context precision **0.544**, context recall **0.483**. |
+
+The generator manual-review worksheet is a separate, small sample: three claims and three facts from one answer, plus one abstention case. In that sample, DSPy had **3/3 supported claims** and **3/3 covered facts**, compared with Groq's **2/3** for each; both generators correctly abstained in the one reviewed abstention case. These labels correspond to **66.67% vs. 100%** faithfulness/completeness and **33.33% vs. 0%** unsupported claims. They are directional observations, not a 35-case human quality score. DSPy was slower: paired successful cases averaged **26.41 s** versus **8.26 s** for Groq (**219.7% higher latency**).
+
+#### Example: grounded answer to a stolen-laptop question
+
+The stored comparison case asks, “My company laptop was stolen. What should I do?” Both generators receive the same retrieved context. One retrieved policy passage says to report a lost or stolen device to IT immediately—within one hour if possible—so IT can remotely wipe it and secure company data.
+
+**Groq excerpt:** “Give IT the laptop’s serial number, last known location…” and “Ask IT for confirmation that the device has been wiped…” Those additional steps do not appear in the retrieved passages for this case.
+
+**DSPy excerpt:** “Report the theft to IT immediately—ideally within one hour…” and “No other actions are specified in the retrieved policies.” In this example, DSPy stays closer to the retrieved evidence, while Groq gives more operational detail than the context supports. This is an illustrative stored output, not a separate manual score for this particular case.
+
+#### Example: abstention when policy evidence is out of scope
+
+In the saved RAGAS run, the question “What is the company’s policy on paid vacation?” is answered by stating that the IT policy documents do not contain vacation information. This is an example of the system abstaining instead of inventing an answer. The 45-case behavior set also includes vague requests such as “My account is not working. What should I do?” with `CLARIFY` as the expected behavior; that entry is a test case, not a reported scored output.
+
+The RAGAS results are a five-question baseline, and one faithfulness score failed to parse. The generator quality labels cover only the small manual sample described above. Use these results to identify areas for iteration, not as broad production-quality claims. The saved artifacts are under `backend/data/processed/reports/`; the comparison and RAGAS runners are in `backend/scripts/evaluation/`.
 
 ## Configuration
 
@@ -444,3 +470,4 @@ If the command lists a virtual environment, remove it from Git's index, add the 
 ## License
 
 No open-source license is currently selected. Add a `LICENSE` file before inviting outside contributions or granting reuse rights.
+
