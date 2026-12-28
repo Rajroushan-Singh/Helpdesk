@@ -1,5 +1,12 @@
 # Helpdesk — AI-Assisted IT Support Platform
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20.18%2B-339933?logo=nodedotjs&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-agent_workflows-5B5BD6)
+![RAG](https://img.shields.io/badge/RAG-FAISS_%2B_BM25-146C5B)
+
 Helpdesk is a full-stack IT support prototype. Employees submit support tickets through a React application. A FastAPI service classifies each ticket, extracts issue details, searches IT policies, drafts a grounded response, and routes the request for clarification, administrator approval, or human support when needed.
 
 The system combines an AI workflow with role-based support operations. It is a development project, not a production IT automation service: password resets and VPN access changes are simulated and are not carried out against real systems.
@@ -8,7 +15,10 @@ The system combines an AI workflow with role-based support operations. It is a d
 
 - [Project capabilities](#project-capabilities)
 - [How a ticket is processed](#how-a-ticket-is-processed)
-- [Technology](#technology)
+- [The five AI agents](#the-five-ai-agents)
+- [Animated agent workflow](#animated-agent-workflow)
+- [System architecture](#system-architecture)
+- [Technology stack](#technology-stack)
 - [Recommended repository layout](#recommended-repository-layout)
 - [Requirements](#requirements)
 - [Run the backend](#run-the-backend)
@@ -68,7 +78,33 @@ The system combines an AI workflow with role-based support operations. It is a d
 
 LangGraph uses the ticket ID as the workflow thread ID. A SQLite checkpoint database stores paused graph state so the workflow can continue after a clarification or approval response.
 
-## Technology
+## The five AI agents
+
+| Agent | Responsibility | Main result |
+| --- | --- | --- |
+| **Intake Agent** | Classifies the ticket, extracts structured details, and assigns priority. | Category, issue summary, affected system, requested action, urgency, and P1–P4 priority. |
+| **Clarification Agent** | Checks whether the request has enough information to continue. | Continues the workflow or pauses for an employee response. |
+| **Knowledge Agent** | Retrieves company IT policy evidence and drafts a grounded response. | Answer with relevant policy sources, or an abstention when evidence is insufficient. |
+| **Action Agent** | Checks whether the requested operation matches a supported action. | Mock action result or a request for administrator approval. |
+| **Escalation Agent** | Evaluates whether the case should be handed to human support. | No handoff, or an escalation for administrator assignment. |
+
+The administrator approval step is a human gate in the workflow, not a sixth AI agent. The support-agent role is also human: assigned agents investigate and record resolution notes.
+
+## Animated agent workflow
+
+The animation highlights each of the five agents in order. Clarification, approval, and human handoff are conditional branches, so a ticket may skip them.
+
+![Animated Helpdesk workflow highlighting the five agents](docs/agent-workflow.gif)
+
+## System architecture
+
+The architecture connects the role-based React workspaces to the FastAPI API, then to the LangGraph workflow, AI and retrieval components, and SQLite persistence.
+
+![Helpdesk full-stack system architecture](docs/helpdesk-architecture.png)
+
+Editable diagram sources: [Mermaid architecture](docs/helpdesk-architecture.mmd), [architecture visual source](docs/helpdesk-architecture.html), and [animated workflow source](docs/agent-workflow.html).
+
+## Technology stack
 
 | Area | Technology |
 | --- | --- |
@@ -106,6 +142,11 @@ helpdesk/
 │   ├── package-lock.json
 │   └── .env.example
 ├── docs/
+│   ├── agent-workflow.gif
+│   ├── agent-workflow.html
+│   ├── helpdesk-architecture.html
+│   ├── helpdesk-architecture.mmd
+│   ├── helpdesk-architecture.png
 │   └── screenshots/
 ├── .gitignore
 └── README.md
