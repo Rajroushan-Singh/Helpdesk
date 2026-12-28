@@ -1,72 +1,99 @@
 flowchart LR
-  subgraph PEOPLE[People]
-    EMP[Employee]
-    ADM[Administrator]
-    HSA[Human support agent]
+  %% Improved AI-Powered IT Support Workflow Architecture
+
+  subgraph PEOPLE["People & Roles"]
+    direction TB
+    EMP["Employee"]
+    ADM["Administrator"]
+    HSA["Human Support Agent"]
   end
 
-  subgraph FRONT[Frontend]
-    UI[React 19 + Vite + Tailwind<br/>Employee · Admin · Agent workspaces]
+  subgraph FRONT["Frontend Workspace"]
+    UI["React 19 + Vite + Tailwind<br/>Employee · Admin · Agent views"]
   end
 
-  subgraph API[Backend]
-    REST[FastAPI REST API<br/>JWT · SQLAlchemy]
-    GRAPH[LangGraph support workflow]
-    INTAKE[Intake Agent<br/>classification · extraction · priority]
-    CLARIFY[Clarification Agent<br/>ask for missing details]
-    KNOWLEDGE[Knowledge Agent<br/>policy-grounded RAG answer]
-    ACTION[Action Agent<br/>supported mock actions]
-    APPROVAL[Admin approval gate<br/>approve / reject]
-    ESCALATION[Escalation Agent<br/>human handoff decision]
-    QUEUE[Admin escalation queue]
-    AGENT[Assigned support agent<br/>progress · resolution notes]
+  subgraph BACKEND["Backend & Orchestration"]
+    direction TB
+    REST["FastAPI REST API<br/>JWT · SQLAlchemy"]
+
+    subgraph GRAPH["LangGraph Support Workflow"]
+      direction TB
+      INTAKE["Intake Agent<br/>classification · extraction · priority"]
+      CLARIFY["Clarification Agent<br/>ask for missing details"]
+      KNOWLEDGE["Knowledge Agent<br/>policy-grounded RAG answer"]
+      ACTION["Action Agent<br/>supported mock actions"]
+      APPROVAL["Admin Approval Gate<br/>approve / reject"]
+      ESCALATION["Escalation Agent<br/>human handoff decision"]
+    end
+
+    QUEUE["Admin Escalation Queue"]
+    AGENT["Assigned Support Agent<br/>progress · resolution notes"]
   end
 
-  subgraph AI[AI and retrieval components]
-    CLASSIFIER[scikit-learn classifier]
-    EXTRACTOR[Groq structured extraction]
-    POLICIES[15 Markdown IT policies]
-    SEARCH[Sentence Transformers + FAISS<br/>BM25 · rank fusion · reranker]
-    GENERATOR[Groq grounded answer generator]
+  subgraph AI["AI & Retrieval Components"]
+    direction TB
+    CLASSIFIER["scikit-learn classifier"]
+    EXTRACTOR["Groq structured extraction"]
+    POLICIES["15 Markdown IT Policies"]
+    SEARCH["Sentence Transformers + FAISS<br/>BM25 · rank fusion · reranker"]
+    GENERATOR["Groq grounded answer generator"]
   end
 
-  subgraph DATA[Persistence]
-    SQL[(SQLite<br/>users · tickets)]
-    CHECKPOINT[(SQLite checkpoint store<br/>paused graph state)]
+  subgraph DATA["Persistence"]
+    direction TB
+    SQL[("SQLite<br/>users · tickets")]
+    CHECKPOINT[("SQLite Checkpoint Store<br/>paused graph state")]
   end
 
+  %% Client -> API
   EMP --> UI
   ADM --> UI
   HSA --> UI
-  UI -->|HTTPS / JSON| REST
-  REST --> GRAPH
-  GRAPH --> INTAKE --> CLARIFY
-  CLARIFY -->|details complete| KNOWLEDGE
-  CLARIFY -.->|clarification needed| EMP
-  EMP -.->|response resumes thread| CLARIFY
-  KNOWLEDGE --> ACTION -->|sensitive mock request| APPROVAL
-  ACTION -->|no approval pause| ESCALATION
-  APPROVAL -->|resume after decision| ESCALATION
-  ESCALATION -->|escalate| QUEUE
-  QUEUE -->|assignment| AGENT
-  AGENT -->|status and resolution| REST
-  ESCALATION -->|no handoff| REST
+  UI -->|"HTTPS / JSON"| REST
 
+  %% Core Workflow
+  REST --> INTAKE
+  INTAKE --> CLARIFY
+  CLARIFY -->|"details complete"| KNOWLEDGE
+  CLARIFY -.->|"clarification needed"| EMP
+  EMP -.->|"response resumes thread"| CLARIFY
+
+  KNOWLEDGE --> ACTION
+  ACTION -->|"sensitive mock request"| APPROVAL
+  ACTION -->|"no approval pause"| ESCALATION
+  APPROVAL -->|"resume after decision"| ESCALATION
+
+  ESCALATION -->|"escalate"| QUEUE
+  QUEUE -->|"assignment"| AGENT
+  AGENT -->|"status & resolution"| REST
+  ESCALATION -->|"no handoff"| REST
+
+  %% AI & RAG Links
   INTAKE -.-> CLASSIFIER
   INTAKE -.-> EXTRACTOR
-  POLICIES --> SEARCH --> KNOWLEDGE
+  POLICIES --> SEARCH
+  SEARCH --> KNOWLEDGE
   KNOWLEDGE -.-> GENERATOR
-  REST --> SQL
-  GRAPH --> CHECKPOINT
-  APPROVAL --> REST
 
-  classDef frontend fill:#142d45,stroke:#38bdf8,color:#eaf6ff,stroke-width:2px
-  classDef agent fill:#18243f,stroke:#818cf8,color:#f3f4ff,stroke-width:2px
-  classDef human fill:#352447,stroke:#e879f9,color:#fff1ff,stroke-width:2px
-  classDef ai fill:#12362f,stroke:#34d399,color:#eafff6,stroke-width:1.5px
-  classDef store fill:#382c18,stroke:#fbbf24,color:#fff9e8,stroke-width:1.5px
-  class UI,REST,GRAPH frontend
+  %% Persistence & HITL Links
+  REST --> SQL
+  APPROVAL --> REST
+  GRAPH -.-> CHECKPOINT
+
+  %% Styling
+  classDef human fill:#f3e8ff,stroke:#9333ea,color:#2e1065,stroke-width:2px
+  classDef frontend fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e,stroke-width:2px
+  classDef api fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b,stroke-width:2px
+  classDef agent fill:#e0e7ff,stroke:#6366f1,color:#1e1b4b,stroke-width:1.5px
+  classDef gate fill:#fce7f3,stroke:#db2777,color:#500724,stroke-width:2px
+  classDef ai fill:#ecfdf5,stroke:#059669,color:#064e3b,stroke-width:1.5px
+  classDef store fill:#fef3c7,stroke:#d97706,color:#451a03,stroke-width:1.5px
+
+  class EMP,ADM,HSA human
+  class UI frontend
+  class REST,QUEUE,AGENT api
   class INTAKE,CLARIFY,KNOWLEDGE,ACTION,ESCALATION agent
-  class ADM,HSA,EMP,APPROVAL,QUEUE,AGENT human
+  class APPROVAL gate
   class CLASSIFIER,EXTRACTOR,POLICIES,SEARCH,GENERATOR ai
   class SQL,CHECKPOINT store
+```[cite: 1, 2, 3]
